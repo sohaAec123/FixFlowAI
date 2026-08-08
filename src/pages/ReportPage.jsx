@@ -44,7 +44,7 @@ export default function ReportPage() {
     if (image) formData.append('image', image);
 
     try {
-      const res = await fetch('http://localhost:5000/report', {
+      const res = await fetch('/report', {
         method: 'POST',
         body: formData,
       });

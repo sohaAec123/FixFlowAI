@@ -8,4 +8,10 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  server: {
+    proxy: {
+      '/report': 'http://localhost:5000',
+      '/uploads': 'http://localhost:5000',
+    },
+  },
 })
